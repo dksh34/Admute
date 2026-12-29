@@ -1,0 +1,6 @@
+{
+  "name": "AdMute",
+  "description": "Automatically detects, mutes, and skips ads on Spotify, YouTube, and YouTube Music, plus SponsorBlock-powered sponsor segment skipping for YouTube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
