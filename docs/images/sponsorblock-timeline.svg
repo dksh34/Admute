@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <rect width="1200" height="250" rx="24" fill="#0E1110" stroke="#222C27" stroke-width="1.5"/>
+
+  <text x="48" y="46" fill="#ECF2EE" font-size="18" font-weight="700">SponsorBlock Interactive Timeline Demo</text>
+  <text x="48" y="68" fill="#8FA096" font-size="12">Proportional segment detection with automatic anti-blip mute &amp; MediaController seekTo()</text>
+
+  <!-- Jump Arc -->
+  <path d="M358 122 C430 62, 540 62, 608 122" fill="none" stroke="#1CE882" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <polygon points="608,122 597,119 603,110" fill="#1CE882"/>
+  <rect x="424" y="68" width="118" height="24" rx="12" fill="#123322" stroke="#1CE882" stroke-opacity="0.5"/>
+  <text x="483" y="84" text-anchor="middle" fill="#1CE882" font-size="10.5" font-weight="700">AUTO-SKIP • 68s</text>
+
+  <!-- Timeline Track -->
+  <rect x="48" y="128" width="1104" height="24" rx="12" fill="#232D28"/>
+  <!-- Intro -->
+  <rect x="48" y="128" width="68" height="24" rx="8" fill="#38BDF8"/>
+  <!-- Sponsor -->
+  <rect x="358" y="128" width="250" height="24" rx="6" fill="#1CE882"/>
+  <!-- Interaction -->
+  <rect x="742" y="128" width="66" height="24" rx="6" fill="#C084FC"/>
+  <!-- Self-promo -->
+  <rect x="875" y="128" width="90" height="24" rx="6" fill="#FFD166"/>
+  <!-- Outro -->
+  <rect x="1050" y="128" width="102" height="24" rx="8" fill="#60A5FA"/>
+
+  <!-- Playhead Marker -->
+  <circle cx="358" cy="140" r="8" fill="#ECF2EE" stroke="#0E1110" stroke-width="2"/>
+  <circle cx="608" cy="140" r="7" fill="#1CE882" stroke="#0E1110" stroke-width="2"/>
+
+  <!-- Time ticks -->
+  <text x="48" y="174" fill="#7E8F85" font-size="11">0:00</text>
+  <text x="358" y="174" text-anchor="middle" fill="#ECF2EE" font-size="11" font-weight="600">1:42</text>
+  <text x="608" y="174" text-anchor="middle" fill="#1CE882" font-size="11" font-weight="600">2:50</text>
+  <text x="1152" y="174" text-anchor="end" fill="#7E8F85" font-size="11">10:00</text>
+
+  <!-- Legend -->
+  <g transform="translate(48, 200)">
+    <circle cx="6" cy="6" r="5.5" fill="#1CE882"/>
+    <text x="18" y="10" fill="#ECF2EE" font-size="11.5">Sponsor</text>
+
+    <circle cx="106" cy="6" r="5.5" fill="#FFD166"/>
+    <text x="118" y="10" fill="#ECF2EE" font-size="11.5">Self-Promo</text>
+
+    <circle cx="222" cy="6" r="5.5" fill="#C084FC"/>
+    <text x="234" y="10" fill="#ECF2EE" font-size="11.5">Interaction</text>
+
+    <circle cx="338" cy="6" r="5.5" fill="#38BDF8"/>
+    <text x="350" y="10" fill="#ECF2EE" font-size="11.5">Intro</text>
+
+    <circle cx="422" cy="6" r="5.5" fill="#60A5FA"/>
+    <text x="434" y="10" fill="#ECF2EE" font-size="11.5">Outro</text>
+
+    <circle cx="508" cy="6" r="5.5" fill="#2DD4BF"/>
+    <text x="520" y="10" fill="#ECF2EE" font-size="11.5">Preview</text>
+
+    <circle cx="598" cy="6" r="5.5" fill="#FB7185"/>
+    <text x="610" y="10" fill="#ECF2EE" font-size="11.5">Filler</text>
+
+    <circle cx="680" cy="6" r="5.5" fill="#FF9F43"/>
+    <text x="692" y="10" fill="#ECF2EE" font-size="11.5">Non-Music</text>
+  </g>
+</svg>

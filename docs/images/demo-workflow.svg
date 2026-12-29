@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <rect width="1200" height="300" rx="24" fill="#0E1110" stroke="#222C27" stroke-width="1.5"/>
+
+  <text x="600" y="42" text-anchor="middle" fill="#ECF2EE" font-size="19" font-weight="700">How AdMute Silences Ads in Real Time</text>
+  <text x="600" y="64" text-anchor="middle" fill="#8FA096" font-size="12">100% on-device detection • zero audio recording • instant volume recovery</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(42, 92)">
+    <rect width="246" height="168" rx="18" fill="#151A18" stroke="#2E3833"/>
+    <rect x="18" y="18" width="44" height="22" rx="11" fill="#123322"/>
+    <text x="40" y="33" text-anchor="middle" fill="#1CE882" font-size="11" font-weight="700">01</text>
+    <text x="18" y="68" fill="#ECF2EE" font-size="15" font-weight="700">Media Signals</text>
+    <text x="18" y="92" fill="#96A59C" font-size="11.5">• Spotify MediaSession &amp;</text>
+    <text x="26" y="109" fill="#96A59C" font-size="11.5">Device Broadcast Status</text>
+    <text x="18" y="130" fill="#96A59C" font-size="11.5">• YouTube &amp; YT Music ads</text>
+    <text x="18" y="150" fill="#96A59C" font-size="11.5">• Share → AdMute video ID</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <path d="M298 176 H328 M320 168 L328 176 L320 184" fill="none" stroke="#1CE882" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(336, 92)">
+    <rect width="246" height="168" rx="18" fill="#151A18" stroke="#2E3833"/>
+    <rect x="18" y="18" width="44" height="22" rx="11" fill="#132933"/>
+    <text x="40" y="33" text-anchor="middle" fill="#38BDF8" font-size="11" font-weight="700">02</text>
+    <text x="18" y="68" fill="#ECF2EE" font-size="15" font-weight="700">Instant Detection</text>
+    <text x="18" y="92" fill="#96A59C" font-size="11.5">• Built-in + custom rules</text>
+    <text x="18" y="113" fill="#96A59C" font-size="11.5">• Optional ≤35s strict check</text>
+    <text x="18" y="134" fill="#96A59C" font-size="11.5">• skip_ad_button overlay ID</text>
+    <text x="18" y="154" fill="#96A59C" font-size="11.5">• SponsorBlock SHA-256</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <path d="M592 176 H622 M614 168 L622 176 L614 184" fill="none" stroke="#FF9F43" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(630, 92)">
+    <rect width="246" height="168" rx="18" fill="#151A18" stroke="#FF9F43" stroke-opacity="0.45"/>
+    <rect x="18" y="18" width="44" height="22" rx="11" fill="#362210"/>
+    <text x="40" y="33" text-anchor="middle" fill="#FF9F43" font-size="11" font-weight="700">03</text>
+    <text x="18" y="68" fill="#FF9F43" font-size="15" font-weight="700">Mute &amp; Skip</text>
+    <text x="18" y="92" fill="#96A59C" font-size="11.5">• Stream Mute or Zero Vol</text>
+    <text x="18" y="113" fill="#96A59C" font-size="11.5">• Auto-tap YouTube Skip</text>
+    <text x="18" y="134" fill="#96A59C" font-size="11.5">• Seek past sponsor read</text>
+    <text x="18" y="154" fill="#96A59C" font-size="11.5">• Media next fallback</text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <path d="M886 176 H916 M908 168 L916 176 L908 184" fill="none" stroke="#1CE882" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(924, 92)">
+    <rect width="234" height="168" rx="18" fill="#151A18" stroke="#1CE882" stroke-opacity="0.45"/>
+    <rect x="18" y="18" width="44" height="22" rx="11" fill="#123322"/>
+    <text x="40" y="33" text-anchor="middle" fill="#1CE882" font-size="11" font-weight="700">04</text>
+    <text x="18" y="68" fill="#1CE882" font-size="15" font-weight="700">Smooth Restore</text>
+    <text x="18" y="92" fill="#96A59C" font-size="11.5">• Safety tail delay buffer</text>
+    <text x="18" y="113" fill="#96A59C" font-size="11.5">• Optional fade-in ramp</text>
+    <text x="18" y="134" fill="#96A59C" font-size="11.5">• 30–180s failsafe unmute</text>
+    <text x="18" y="154" fill="#96A59C" font-size="11.5">• Local Room event log</text>
+  </g>
+</svg>

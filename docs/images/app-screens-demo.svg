@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E0D"/>
+      <stop offset="50%" stop-color="#0E1110"/>
+      <stop offset="100%" stop-color="#111916"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="50%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#1CE882" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#1CE882" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="50%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#FF9F43" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF9F43" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="580" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="578" rx="27" fill="none" stroke="#222C27" stroke-width="1.5"/>
+  <circle cx="195" cy="250" r="190" fill="url(#glowGreen)"/>
+  <circle cx="465" cy="260" r="170" fill="url(#glowAmber)"/>
+  <circle cx="735" cy="270" r="160" fill="url(#glowGreen)"/>
+  <circle cx="1005" cy="250" r="160" fill="url(#glowGreen)"/>
+
+  <!-- Header -->
+  <text x="600" y="48" text-anchor="middle" fill="#ECF2EE" font-size="22" font-weight="700" letter-spacing="-0.3">AdMute — Interface &amp; Live Flow Showcase</text>
+  <text x="600" y="72" text-anchor="middle" fill="#8FA096" font-size="13">Obsidian Studio Material 3 UI • Adaptive Dark &amp; Light Theme</text>
+
+  <!-- Phone 1: Shield -->
+  <g transform="translate(80, 102)" filter="url(#shadow)">
+    <rect width="230" height="444" rx="30" fill="#151A18" stroke="#2E3833" stroke-width="2"/>
+    <rect x="85" y="10" width="60" height="6" rx="3" fill="#27312C"/>
+    <!-- Status -->
+    <text x="20" y="42" fill="#ECF2EE" font-size="16" font-weight="700">AdMute</text>
+    <text x="20" y="56" fill="#7E8F85" font-size="9">Spotify + YouTube active</text>
+    <rect x="166" y="31" width="46" height="19" rx="9.5" fill="#123322"/>
+    <circle cx="177" cy="40.5" r="3" fill="#1CE882"/>
+    <text x="184" y="44" fill="#1CE882" font-size="8.5" font-weight="700">LIVE</text>
+    <!-- Hero Card -->
+    <rect x="14" y="70" width="202" height="196" rx="20" fill="#121715" stroke="#1CE882" stroke-opacity="0.35"/>
+    <circle cx="115" cy="134" r="46" fill="none" stroke="#1CE882" stroke-opacity="0.28" stroke-width="1.5"/>
+    <circle cx="115" cy="134" r="34" fill="#18211D" stroke="#1CE882" stroke-width="2"/>
+    <!-- Shield glyph -->
+    <path d="M115 117 L128 122 V133 C128 142 122 148 115 151 C108 148 102 142 102 133 V122 Z" fill="#1CE882"/>
+    <text x="115" y="200" text-anchor="middle" fill="#ECF2EE" font-size="12.5" font-weight="700">Playback protected</text>
+    <text x="115" y="216" text-anchor="middle" fill="#8FA096" font-size="8.5">Ready to silence &amp; skip ads</text>
+    <!-- Action buttons -->
+    <rect x="26" y="230" width="84" height="24" rx="12" fill="#1CE882"/>
+    <text x="68" y="245.5" text-anchor="middle" fill="#052414" font-size="9" font-weight="700">Spotify</text>
+    <rect x="116" y="230" width="88" height="24" rx="12" fill="#232D28"/>
+    <text x="160" y="245.5" text-anchor="middle" fill="#ECF2EE" font-size="9" font-weight="600">YouTube</text>
+    <!-- Protected app chips -->
+    <rect x="14" y="280" width="63" height="24" rx="12" fill="#123322" stroke="#1CE882" stroke-opacity="0.45"/>
+    <text x="45.5" y="295.5" text-anchor="middle" fill="#1CE882" font-size="8.5" font-weight="600">Spotify</text>
+    <rect x="83" y="280" width="64" height="24" rx="12" fill="#123322" stroke="#1CE882" stroke-opacity="0.45"/>
+    <text x="115" y="295.5" text-anchor="middle" fill="#1CE882" font-size="8.5" font-weight="600">YouTube</text>
+    <rect x="153" y="280" width="63" height="24" rx="12" fill="#123322" stroke="#1CE882" stroke-opacity="0.45"/>
+    <text x="184.5" y="295.5" text-anchor="middle" fill="#1CE882" font-size="8.5" font-weight="600">YT Music</text>
+    <!-- Metrics -->
+    <rect x="14" y="316" width="63" height="46" rx="12" fill="#1C2320"/>
+    <text x="24" y="338" fill="#FF9F43" font-size="15" font-weight="700">12</text>
+    <text x="24" y="352" fill="#8FA096" font-size="8">Ads muted</text>
+    <rect x="83" y="316" width="64" height="46" rx="12" fill="#1C2320"/>
+    <text x="93" y="338" fill="#1CE882" font-size="15" font-weight="700">4m</text>
+    <text x="93" y="352" fill="#8FA096" font-size="8">Quiet time</text>
+    <rect x="153" y="316" width="63" height="46" rx="12" fill="#1C2320"/>
+    <text x="163" y="338" fill="#ECF2EE" font-size="15" font-weight="700">9</text>
+    <text x="163" y="352" fill="#8FA096" font-size="8">Skips sent</text>
+    <!-- Bottom nav -->
+    <rect x="1" y="400" width="228" height="43" rx="22" fill="#121715"/>
+    <rect x="18" y="408" width="38" height="16" rx="8" fill="#123322"/>
+    <text x="37" y="434" text-anchor="middle" fill="#1CE882" font-size="7.5" font-weight="700">Shield</text>
+    <text x="80" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Sponsors</text>
+    <text x="122" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">History</text>
+    <text x="162" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Rules</text>
+    <text x="200" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Settings</text>
+    <text x="115" y="468" text-anchor="middle" fill="#1CE882" font-size="11" font-weight="600">1. Shield Dashboard</text>
+  </g>
+
+  <!-- Phone 2: Ad Muted State -->
+  <g transform="translate(350, 102)" filter="url(#shadow)">
+    <rect width="230" height="444" rx="30" fill="#151A18" stroke="#FF9F43" stroke-opacity="0.55" stroke-width="2"/>
+    <rect x="85" y="10" width="60" height="6" rx="3" fill="#27312C"/>
+    <text x="20" y="42" fill="#ECF2EE" font-size="16" font-weight="700">AdMute</text>
+    <text x="20" y="56" fill="#7E8F85" font-size="9">Media muted • saved 65%</text>
+    <rect x="150" y="31" width="62" height="19" rx="9.5" fill="#362210"/>
+    <circle cx="160" cy="40.5" r="3" fill="#FF9F43"/>
+    <text x="167" y="44" fill="#FF9F43" font-size="8" font-weight="700">MUTED</text>
+    <!-- Hero muted -->
+    <rect x="14" y="70" width="202" height="196" rx="20" fill="#171410" stroke="#FF9F43" stroke-opacity="0.45"/>
+    <circle cx="115" cy="134" r="46" fill="none" stroke="#FF9F43" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="115" cy="134" r="34" fill="#281B10" stroke="#FF9F43" stroke-width="2"/>
+    <path d="M104 128 H110 L118 121 V147 L110 140 H104 Z" fill="#FF9F43"/>
+    <line x1="122" y1="129" x2="130" y2="139" stroke="#FF9F43" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="130" y1="129" x2="122" y2="139" stroke="#FF9F43" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="115" y="198" text-anchor="middle" fill="#FF9F43" font-size="12.5" font-weight="700">YouTube ad muted</text>
+    <text x="115" y="214" text-anchor="middle" fill="#9A8E80" font-size="8.5">Tapped Skip button automatically</text>
+    <rect x="34" y="230" width="162" height="26" rx="13" fill="#FF9F43"/>
+    <text x="115" y="246.5" text-anchor="middle" fill="#291400" font-size="9.5" font-weight="700">Unmute Now</text>
+    <!-- Live monitor -->
+    <rect x="14" y="280" width="202" height="96" rx="16" fill="#1C2320"/>
+    <text x="26" y="300" fill="#ECF2EE" font-size="10.5" font-weight="700">Live Session Monitor</text>
+    <text x="26" y="314" fill="#7E8F85" font-size="8">YouTube • Accessibility</text>
+    <line x1="26" y1="326" x2="204" y2="326" stroke="#2E3833"/>
+    <rect x="26" y="336" width="54" height="16" rx="8" fill="#362210"/>
+    <text x="53" y="347" text-anchor="middle" fill="#FF9F43" font-size="7.5" font-weight="700">AD OVERLAY</text>
+    <text x="86" y="347" fill="#ECF2EE" font-size="8.5">skip_ad_button detected</text>
+    <text x="26" y="366" fill="#1CE882" font-size="8" font-weight="600">↻ Auto-restores volume when finished</text>
+    <rect x="1" y="400" width="228" height="43" rx="22" fill="#121715"/>
+    <text x="37" y="434" text-anchor="middle" fill="#FF9F43" font-size="7.5" font-weight="700">Shield</text>
+    <text x="80" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Sponsors</text>
+    <text x="122" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">History</text>
+    <text x="162" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Rules</text>
+    <text x="200" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Settings</text>
+    <text x="115" y="468" text-anchor="middle" fill="#FF9F43" font-size="11" font-weight="600">2. Auto-Mute &amp; Skip</text>
+  </g>
+
+  <!-- Phone 3: SponsorBlock -->
+  <g transform="translate(620, 102)" filter="url(#shadow)">
+    <rect width="230" height="444" rx="30" fill="#151A18" stroke="#2E3833" stroke-width="2"/>
+    <rect x="85" y="10" width="60" height="6" rx="3" fill="#27312C"/>
+    <text x="20" y="42" fill="#ECF2EE" font-size="15.5" font-weight="700">Sponsor Skip</text>
+    <text x="20" y="56" fill="#7E8F85" font-size="8.5">SHA-256 hash-prefix lookup</text>
+    <rect x="162" y="31" width="50" height="19" rx="9.5" fill="#123322"/>
+    <text x="187" y="44" text-anchor="middle" fill="#1CE882" font-size="8" font-weight="700">ACTIVE</text>
+    <!-- Video Card + Timeline -->
+    <rect x="14" y="70" width="202" height="114" rx="18" fill="#1C2320" stroke="#1CE882" stroke-opacity="0.35"/>
+    <text x="26" y="92" fill="#ECF2EE" font-size="10.5" font-weight="700">Share → AdMute</text>
+    <text x="26" y="106" fill="#8FA096" font-size="8">3 segments • 1 skipped</text>
+    <!-- Multi-color bar -->
+    <rect x="26" y="122" width="178" height="10" rx="5" fill="#2A3430"/>
+    <rect x="26" y="122" width="20" height="10" rx="3" fill="#38BDF8"/>
+    <rect x="84" y="122" width="38" height="10" rx="3" fill="#1CE882"/>
+    <rect x="174" y="122" width="30" height="10" rx="3" fill="#60A5FA"/>
+    <circle cx="84" cy="127" r="4.5" fill="#ECF2EE"/>
+    <text x="26" y="148" fill="#7E8F85" font-size="7.5">1:42</text>
+    <text x="204" y="148" text-anchor="end" fill="#7E8F85" font-size="7.5">10:00</text>
+    <text x="26" y="168" fill="#1CE882" font-size="8" font-weight="600">Seeking past Sponsor segment…</text>
+    <!-- Segment rows -->
+    <rect x="14" y="196" width="202" height="44" rx="12" fill="#14231C" stroke="#1CE882"/>
+    <circle cx="28" cy="218" r="4" fill="#1CE882"/>
+    <text x="38" y="214" fill="#ECF2EE" font-size="9.5" font-weight="700">Sponsor</text>
+    <text x="38" y="228" fill="#8FA096" font-size="8">1:42 → 2:50 • 68s</text>
+    <rect x="160" y="206" width="44" height="24" rx="12" fill="#1CE882"/>
+    <text x="182" y="221.5" text-anchor="middle" fill="#052414" font-size="8" font-weight="700">Skip</text>
+
+    <rect x="14" y="248" width="202" height="44" rx="12" fill="#1C2320"/>
+    <circle cx="28" cy="270" r="4" fill="#38BDF8"/>
+    <text x="38" y="266" fill="#ECF2EE" font-size="9.5" font-weight="700">Intro</text>
+    <text x="38" y="280" fill="#8FA096" font-size="8">0:00 → 0:22 • 22s</text>
+    <rect x="160" y="258" width="44" height="24" rx="12" fill="#25302B"/>
+    <text x="182" y="273.5" text-anchor="middle" fill="#ECF2EE" font-size="8">Skip</text>
+
+    <!-- Category pills -->
+    <rect x="14" y="308" width="60" height="22" rx="11" fill="#123322"/>
+    <text x="44" y="322" text-anchor="middle" fill="#1CE882" font-size="8">Sponsor</text>
+    <rect x="80" y="308" width="68" height="22" rx="11" fill="#332B12"/>
+    <text x="114" y="322" text-anchor="middle" fill="#FFD166" font-size="8">Self-Promo</text>
+    <rect x="154" y="308" width="62" height="22" rx="11" fill="#132933"/>
+    <text x="185" y="322" text-anchor="middle" fill="#38BDF8" font-size="8">Intro</text>
+    <rect x="14" y="336" width="70" height="22" rx="11" fill="#261933"/>
+    <text x="49" y="350" text-anchor="middle" fill="#C084FC" font-size="8">Interaction</text>
+    <rect x="90" y="336" width="54" height="22" rx="11" fill="#162235"/>
+    <text x="117" y="350" text-anchor="middle" fill="#60A5FA" font-size="8">Outro</text>
+    <rect x="150" y="336" width="66" height="22" rx="11" fill="#332210"/>
+    <text x="183" y="350" text-anchor="middle" fill="#FF9F43" font-size="8">Non-Music</text>
+
+    <rect x="1" y="400" width="228" height="43" rx="22" fill="#121715"/>
+    <text x="37" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Shield</text>
+    <rect x="61" y="408" width="38" height="16" rx="8" fill="#123322"/>
+    <text x="80" y="434" text-anchor="middle" fill="#1CE882" font-size="7.5" font-weight="700">Sponsors</text>
+    <text x="122" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">History</text>
+    <text x="162" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Rules</text>
+    <text x="200" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Settings</text>
+    <text x="115" y="468" text-anchor="middle" fill="#38BDF8" font-size="11" font-weight="600">3. SponsorBlock Skip</text>
+  </g>
+
+  <!-- Phone 4: Rules & History -->
+  <g transform="translate(890, 102)" filter="url(#shadow)">
+    <rect width="230" height="444" rx="30" fill="#151A18" stroke="#2E3833" stroke-width="2"/>
+    <rect x="85" y="10" width="60" height="6" rx="3" fill="#27312C"/>
+    <text x="20" y="42" fill="#ECF2EE" font-size="15.5" font-weight="700">Rules</text>
+    <text x="20" y="56" fill="#7E8F85" font-size="8.5">10+ multilingual signatures</text>
+    <!-- Strict clip toggle -->
+    <rect x="14" y="70" width="202" height="54" rx="14" fill="#1C2320"/>
+    <text x="26" y="92" fill="#ECF2EE" font-size="9.5" font-weight="700">Strict Short-Clip Check</text>
+    <text x="26" y="106" fill="#8FA096" font-size="7.5">Flag ≤35s missing metadata</text>
+    <rect x="172" y="88" width="32" height="18" rx="9" fill="#1CE882"/>
+    <circle cx="195" cy="97" r="6.5" fill="#052414"/>
+    <!-- Rule Tester -->
+    <rect x="14" y="134" width="202" height="88" rx="14" fill="#1C2320"/>
+    <text x="26" y="154" fill="#1CE882" font-size="9.5" font-weight="700">Live Rule Tester</text>
+    <rect x="26" y="164" width="178" height="22" rx="8" fill="#121715" stroke="#2E3833"/>
+    <text x="34" y="178" fill="#ECF2EE" font-size="8.5">Advertisement</text>
+    <rect x="26" y="192" width="178" height="20" rx="8" fill="#362210"/>
+    <text x="34" y="205" fill="#FF9F43" font-size="8" font-weight="600">Would Mute &amp; Skip • 96%</text>
+    <!-- Rules list -->
+    <rect x="14" y="234" width="202" height="38" rx="12" fill="#1C2320"/>
+    <text x="26" y="252" fill="#ECF2EE" font-size="9" font-weight="600">Advertisement</text>
+    <text x="26" y="264" fill="#1CE882" font-size="7.5">TITLE • Built-in</text>
+    <rect x="176" y="246" width="28" height="14" rx="7" fill="#1CE882"/>
+    <circle cx="197" cy="253" r="5" fill="#052414"/>
+
+    <rect x="14" y="279" width="202" height="38" rx="12" fill="#1C2320"/>
+    <text x="26" y="297" fill="#ECF2EE" font-size="9" font-weight="600">Sponsored</text>
+    <text x="26" y="309" fill="#1CE882" font-size="7.5">ANY • Built-in</text>
+    <rect x="176" y="291" width="28" height="14" rx="7" fill="#1CE882"/>
+    <circle cx="197" cy="298" r="5" fill="#052414"/>
+
+    <rect x="14" y="324" width="202" height="38" rx="12" fill="#1C2320"/>
+    <text x="26" y="342" fill="#ECF2EE" font-size="9" font-weight="600">Werbung / Publicité</text>
+    <text x="26" y="354" fill="#FF9F43" font-size="7.5">CUSTOM • Multilingual</text>
+    <rect x="176" y="336" width="28" height="14" rx="7" fill="#1CE882"/>
+    <circle cx="197" cy="343" r="5" fill="#052414"/>
+
+    <rect x="1" y="400" width="228" height="43" rx="22" fill="#121715"/>
+    <text x="37" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Shield</text>
+    <text x="80" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Sponsors</text>
+    <text x="122" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">History</text>
+    <rect x="144" y="408" width="36" height="16" rx="8" fill="#123322"/>
+    <text x="162" y="434" text-anchor="middle" fill="#1CE882" font-size="7.5" font-weight="700">Rules</text>
+    <text x="200" y="434" text-anchor="middle" fill="#6E7F76" font-size="7.5">Settings</text>
+    <text x="115" y="468" text-anchor="middle" fill="#C084FC" font-size="11" font-weight="600">4. Rules &amp; Live Tester</text>
+  </g>
+</svg>
